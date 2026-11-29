@@ -1,0 +1,21 @@
+{
+  "terminal_exe": "C:\\Program Files\\MetaTrader 5 Tester\\terminal64.exe",
+  "data_dir": "C:\\Users\\YOU\\AppData\\Roaming\\MetaQuotes\\Terminal\\<TERMINAL_ID>",
+  "portable": false,
+  "symbol": "XAUUSD",
+  "timeframe": "H1",
+  "model": 4,
+  "deposit": 10000,
+  "currency": "USD",
+  "leverage": "1:500",
+  "timeout_s": 21600,
+  "out_dir": "reports",
+  "periods": {
+    "P1": ["2025.03.01", "2025.05.31"],
+    "P2": ["2025.05.01", "2025.07.31"],
+    "P3": ["2025.08.01", "2025.11.30"],
+    "P4": ["2026.01.01", "2026.03.31"],
+    "P5": ["2026.04.01", "2026.09.26"],
+    "CONT": ["2025.03.01", "2026.09.26"]
+  }
+}

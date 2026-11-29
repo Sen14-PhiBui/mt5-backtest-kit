@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+reports/
+*.htm
+*.html
+*.csv
+!examples/*.csv
+*.parquet
+*.pkl
+*.ex5
+*.set
